@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-11T21:08:59+00:00",
+ "generado": "2026-12-12T01:32:52+00:00",
  "errores": [],
  "aviso": "Información, no asesoría financiera personalizada. La app no ejecuta operaciones.",
  "activos": [
@@ -9,9 +9,9 @@
    "tipo": "cripto",
    "validada": true,
    "marco": "4h",
-   "vela_cierre_t": 1797004800,
-   "precio": 46649.71,
-   "cambio_pct": -0.12,
+   "vela_cierre_t": 1797019200,
+   "precio": 46962.88,
+   "cambio_pct": 0.67,
    "sesgo": "bajista",
    "estado": "mantener short",
    "nuevo": false,
@@ -25,22 +25,21 @@
     "precio": 58738.33
    },
    "indicadores": {
-    "ema50": 49137.435491,
-    "ema200": 58745.643889,
-    "rsi14": 42.7,
-    "atr14": 1257.096823,
-    "macd": -452.448639,
-    "macd_senal": -305.812734,
+    "ema50": 49052.158805,
+    "ema200": 58628.408581,
+    "rsi14": 44.98,
+    "atr14": 1209.921335,
+    "macd": -442.81237,
+    "macd_senal": -333.212661,
     "canal_sup": 51100.24,
     "canal_inf": 45649.23,
-    "stop_atr_dist": 5028.38729
+    "stop_atr_dist": 4839.685341
    },
    "gatillos": {
     "long": "Cierre sobre 51100.2 y sobre la EMA 200",
     "short": "Cierre bajo 45649.2 y bajo la EMA 200"
    },
    "serie": [
-    59696.32,
     59860.18,
     60190.0,
     60026.04,
@@ -99,7 +98,8 @@
     46304.68,
     46946.51,
     46707.93,
-    46649.71
+    46649.71,
+    46962.88
    ],
    "obsoleto": false
   },
@@ -109,9 +109,9 @@
    "tipo": "cripto",
    "validada": true,
    "marco": "4h",
-   "vela_cierre_t": 1797004800,
-   "precio": 1442.19,
-   "cambio_pct": 0.17,
+   "vela_cierre_t": 1797019200,
+   "precio": 1449.66,
+   "cambio_pct": 0.52,
    "sesgo": "bajista",
    "estado": "mantener short",
    "nuevo": false,
@@ -125,22 +125,21 @@
     "precio": 1640.95
    },
    "indicadores": {
-    "ema50": 1484.372774,
-    "ema200": 1714.552454,
-    "rsi14": 46.31,
-    "atr14": 39.756375,
-    "macd": -5.379343,
-    "macd_senal": -3.360167,
+    "ema50": 1483.011489,
+    "ema200": 1711.917002,
+    "rsi14": 47.93,
+    "atr14": 38.158777,
+    "macd": -5.323963,
+    "macd_senal": -3.752926,
     "canal_sup": 1541.74,
     "canal_inf": 1402.65,
-    "stop_atr_dist": 159.025501
+    "stop_atr_dist": 152.635108
    },
    "gatillos": {
     "long": "Cierre sobre 1541.74 y sobre la EMA 200",
     "short": "Cierre bajo 1402.65 y bajo la EMA 200"
    },
    "serie": [
-    1663.52,
     1665.01,
     1677.43,
     1681.7,
@@ -199,7 +198,8 @@
     1433.89,
     1459.47,
     1439.69,
-    1442.19
+    1442.19,
+    1449.66
    ],
    "obsoleto": false
   },
@@ -209,9 +209,9 @@
    "tipo": "cripto",
    "validada": false,
    "marco": "4h",
-   "vela_cierre_t": 1797004800,
-   "precio": 56.17,
-   "cambio_pct": -1.23,
+   "vela_cierre_t": 1797019200,
+   "precio": 57.33,
+   "cambio_pct": 2.07,
    "sesgo": "bajista",
    "estado": "mantener short",
    "nuevo": false,
@@ -225,22 +225,21 @@
     "precio": 67.81
    },
    "indicadores": {
-    "ema50": 61.284348,
-    "ema200": 71.607051,
-    "rsi14": 34.89,
-    "atr14": 1.638108,
-    "macd": -1.181744,
-    "macd_senal": -0.849908,
+    "ema50": 61.129275,
+    "ema200": 71.465005,
+    "rsi14": 41.11,
+    "atr14": 1.619672,
+    "macd": -1.166188,
+    "macd_senal": -0.913164,
     "canal_sup": 63.27,
     "canal_inf": 55.96,
-    "stop_atr_dist": 6.552432
+    "stop_atr_dist": 6.478687
    },
    "gatillos": {
     "long": "Cierre sobre 63.27 y sobre la EMA 200",
     "short": "Cierre bajo 55.96 y bajo la EMA 200"
    },
    "serie": [
-    72.49,
     72.45,
     72.81,
     72.56,
@@ -299,7 +298,8 @@
     56.67,
     57.48,
     56.87,
-    56.17
+    56.17,
+    57.33
    ],
    "obsoleto": false
   },
@@ -309,9 +309,9 @@
    "tipo": "cripto",
    "validada": false,
    "marco": "4h",
-   "vela_cierre_t": 1797004800,
-   "precio": 443.4,
-   "cambio_pct": 0.56,
+   "vela_cierre_t": 1797019200,
+   "precio": 445.79,
+   "cambio_pct": 0.54,
    "sesgo": "bajista",
    "estado": "mantener short",
    "nuevo": false,
@@ -325,22 +325,21 @@
     "precio": 536.02
    },
    "indicadores": {
-    "ema50": 464.233963,
-    "ema200": 546.628997,
-    "rsi14": 44.39,
-    "atr14": 10.114351,
-    "macd": -5.145146,
-    "macd_senal": -5.587605,
+    "ema50": 463.51067,
+    "ema200": 545.625617,
+    "rsi14": 46.62,
+    "atr14": 9.711897,
+    "macd": -4.633959,
+    "macd_senal": -5.396876,
     "canal_sup": 467.0,
     "canal_inf": 433.1,
-    "stop_atr_dist": 40.457403
+    "stop_atr_dist": 38.847589
    },
    "gatillos": {
     "long": "Cierre sobre 467 y sobre la EMA 200",
     "short": "Cierre bajo 433.1 y bajo la EMA 200"
    },
    "serie": [
-    565.92,
     565.47,
     569.5,
     565.26,
@@ -399,7 +398,8 @@
     437.28,
     443.22,
     440.91,
-    443.4
+    443.4,
+    445.79
    ],
    "obsoleto": false
   },
@@ -409,9 +409,9 @@
    "tipo": "cripto",
    "validada": false,
    "marco": "4h",
-   "vela_cierre_t": 1797004800,
-   "precio": 0.7673,
-   "cambio_pct": -0.42,
+   "vela_cierre_t": 1797019200,
+   "precio": 0.7747,
+   "cambio_pct": 0.96,
    "sesgo": "bajista",
    "estado": "mantener short",
    "nuevo": false,
@@ -425,22 +425,21 @@
     "precio": 0.909
    },
    "indicadores": {
-    "ema50": 0.807884,
-    "ema200": 0.936654,
-    "rsi14": 38.63,
-    "atr14": 0.018675,
-    "macd": -0.006489,
-    "macd_senal": -0.003162,
+    "ema50": 0.806582,
+    "ema200": 0.935042,
+    "rsi14": 42.66,
+    "atr14": 0.018027,
+    "macd": -0.006774,
+    "macd_senal": -0.003884,
     "canal_sup": 0.8344,
     "canal_inf": 0.7604,
-    "stop_atr_dist": 0.074702
+    "stop_atr_dist": 0.072109
    },
    "gatillos": {
     "long": "Cierre sobre 0.8344 y sobre la EMA 200",
     "short": "Cierre bajo 0.7604 y bajo la EMA 200"
    },
    "serie": [
-    0.9474,
     0.9461,
     0.9463,
     0.9425,
@@ -499,7 +498,8 @@
     0.7748,
     0.7806,
     0.7705,
-    0.7673
+    0.7673,
+    0.7747
    ],
    "obsoleto": false
   },
